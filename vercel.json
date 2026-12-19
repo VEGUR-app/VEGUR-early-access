@@ -1,5 +1,8 @@
 {
   "redirects": [
+    { "source": "/karte-a", "destination": "https://vegur.vercel.app/?ref=alte-seite-karte-a", "permanent": true },
+    { "source": "/karte-b", "destination": "https://vegur.vercel.app/?ref=alte-seite-karte-b", "permanent": true },
+    { "source": "/karte-c", "destination": "https://vegur.vercel.app/?ref=alte-seite-karte-c", "permanent": true },
     { "source": "/(.*)", "destination": "https://vegur.vercel.app/?ref=alte-seite", "permanent": true }
   ]
 }
